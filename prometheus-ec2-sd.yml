@@ -157,9 +157,9 @@ scrape_configs:
   - job_name: blackbox_http
     metrics_path: /probe
     static_configs:
-      - targets: [https://expense.daws88s.online]
+      - targets: [https://expense.lingaiah.space]
         labels: { probe: alb, module: https_2xx }
-      - targets: [http://expense.daws88s.online]
+      - targets: [http://expense.lingaiah.space]
         labels: { probe: alb_redirect, module: http_redirects_to_https }
     relabel_configs:
       - source_labels: [__address__]       # (1) website -> ?target=
